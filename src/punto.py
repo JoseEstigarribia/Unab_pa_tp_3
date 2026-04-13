@@ -19,9 +19,9 @@ class Punto():
         return self.eje_x
     def get_eje_y(self):
         return self.eje_y
-    def set_eje_x(self,valor=int):
+    def set_eje_x(self,valor):
         self.eje_x = valor
-    def set_eje_y(self,valor=int):
+    def set_eje_y(self,valor):
         self.eje_y = valor
     def impresion(self):
         return f"Coordenadas del Punto({self.get_eje_x()};{self.get_eje_y()})"
